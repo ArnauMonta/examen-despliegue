@@ -1,0 +1,3 @@
+<?php
+// Archivo de configuración
+?>
